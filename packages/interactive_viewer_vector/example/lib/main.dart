@@ -1,6 +1,6 @@
 import "package:flutter/gestures.dart";
-import "package:flutter/material.dart";
 import "package:interactive_viewer_vector/interactive_viewer_vector.dart";
+import "package:material_ui/material_ui.dart";
 
 void main() {
   runApp(const VectorDemoApp());

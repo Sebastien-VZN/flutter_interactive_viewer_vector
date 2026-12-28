@@ -1,6 +1,6 @@
-import "package:flutter/material.dart";
 import "package:flutter_test/flutter_test.dart";
 import "package:interactive_viewer_vector/interactive_viewer_vector.dart";
+import "package:material_ui/material_ui.dart";
 
 /// Tests pour la méthode [TransformationControllerVector.clampTranslate].
 ///

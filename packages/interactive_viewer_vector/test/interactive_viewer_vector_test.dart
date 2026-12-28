@@ -1,6 +1,6 @@
-import "package:flutter/material.dart";
 import "package:flutter_test/flutter_test.dart";
 import "package:interactive_viewer_vector/interactive_viewer_vector.dart";
+import "package:material_ui/material_ui.dart";
 import "package:vector_math/vector_math_64.dart" show Quad, Vector3;
 
 void main() {

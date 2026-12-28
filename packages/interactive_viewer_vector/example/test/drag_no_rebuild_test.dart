@@ -1,8 +1,8 @@
 import "package:flutter/gestures.dart"
     show kPrimaryMouseButton, PointerDeviceKind, PointerDownEvent, PointerMoveEvent, PointerUpEvent;
-import "package:flutter/material.dart";
 import "package:flutter_test/flutter_test.dart";
 import "package:interactive_viewer_vector/interactive_viewer_vector.dart";
+import "package:material_ui/material_ui.dart";
 
 /// Test de performance pour le drag de node dans l'app d'exemple.
 ///

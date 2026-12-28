@@ -5,14 +5,15 @@ publish_to: 'none'
 version: 1.0.2+3
 
 environment:
-  sdk: ^3.12.2
+  sdk: ^3.13.0
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.14.0
   interactive_viewer_vector:
     path: ../
-  cupertino_icons: ^1.0.8
+  cupertino_icons: ^2.0.0
 
 dev_dependencies:
   flutter_test:

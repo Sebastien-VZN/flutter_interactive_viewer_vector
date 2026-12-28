@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.7
+
+- The library now imports `package:flutter/widgets.dart` only: it no longer depends on the Material library deprecated in Flutter 3.47.
+- Example and tests migrated to `material_ui`.
+- Example app aligned to the Flutter 3.50.4 Android matrix: AGP `9.3.1`, Kotlin Gradle Plugin `2.4.20`, Gradle wrapper `9.5.0`.
+- Requires Flutter `>=3.47.0` and Dart `^3.13.0`.
+
 ## 0.2.6 
 - Update package flutter
 
