@@ -112,54 +112,6 @@ jobs:
           path: interactive-viewer-vector-windows.zip
           retention-days: 1
 
-  macos-build:
-    name: "macOS"
-    needs: validate
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: subosito/flutter-action@v2
-        with:
-          channel: 'stable'
-      - name: "Get Dependencies"
-        run: flutter pub get
-      - name: "Build macOS (Release)"
-        working-directory: packages/interactive_viewer_vector/example
-        run: flutter build macos --release
-      - name: "Archive macOS Build"
-        working-directory: packages/interactive_viewer_vector/example/build/macos/Build/Products/Release
-        run: zip -r $GITHUB_WORKSPACE/interactive-viewer-vector-macos.zip *.app
-      - name: "Upload macOS"
-        uses: actions/upload-artifact@v7
-        with:
-          name: macos-build
-          path: interactive-viewer-vector-macos.zip
-          retention-days: 1
-
-  ios-build:
-    name: "iOS"
-    needs: validate
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: subosito/flutter-action@v2
-        with:
-          channel: 'stable'
-      - name: "Get Dependencies"
-        run: flutter pub get
-      - name: "Build iOS (Release, no codesign)"
-        working-directory: packages/interactive_viewer_vector/example
-        run: flutter build ios --release --no-codesign
-      - name: "Archive iOS Build"
-        working-directory: packages/interactive_viewer_vector/example/build/ios/iphoneos
-        run: zip -r $GITHUB_WORKSPACE/interactive-viewer-vector-ios.zip Runner.app
-      - name: "Upload iOS"
-        uses: actions/upload-artifact@v7
-        with:
-          name: ios-build
-          path: interactive-viewer-vector-ios.zip
-          retention-days: 1
-
   purge-artifacts:
     name: "Purge Old Artifacts"
     runs-on: ubuntu-latest
@@ -190,7 +142,7 @@ jobs:
 
   release:
     name: "GitHub Release"
-    needs: [android-build, linux-build, windows-build, macos-build, ios-build]
+    needs: [android-build, linux-build, windows-build]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
@@ -223,8 +175,6 @@ jobs:
           cp release-artifacts/android-apk/app-release.apk deploy/interactive-viewer-vector-android.apk
           cp release-artifacts/linux-build/interactive-viewer-vector-linux.tar.gz deploy/
           cp release-artifacts/windows-build/interactive-viewer-vector-windows.zip deploy/
-          cp release-artifacts/macos-build/interactive-viewer-vector-macos.zip deploy/
-          cp release-artifacts/ios-build/interactive-viewer-vector-ios.zip deploy/
 
       - name: "Create GitHub Release"
         uses: softprops/action-gh-release@v3

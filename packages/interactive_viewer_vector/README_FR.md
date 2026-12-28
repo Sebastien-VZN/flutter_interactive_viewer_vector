@@ -74,8 +74,8 @@ Natif uniquement — le rendu CanvasKit/HTML sur le web a ses propres caractéri
 | Android | Validé manuellement |
 | Linux | Validé manuellement |
 | Windows | Validé manuellement |
-| iOS | Compilé par CI, pas de tests runtime |
-| macOS | Compilé par CI, pas de tests runtime |
+| iOS | Plus compilé ni testé |
+| macOS | Plus compilé ni testé |
 
 ## Origine & licence
 

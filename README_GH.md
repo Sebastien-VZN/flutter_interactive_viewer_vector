@@ -115,10 +115,10 @@ Native only — CanvasKit/HTML rendering on the web has its own performance char
 | Android | Manually validated |
 | Linux | Manually validated |
 | Windows | Manually validated |
-| iOS | CI-compiled, no runtime tests |
-| macOS | CI-compiled, no runtime tests |
+| iOS | No longer built or tested |
+| macOS | No longer built or tested |
 
-Tested personally on **Android, Linux and Windows** — that's the hardware I have. iOS and macOS compile cleanly on every CI run but I have no devices to runtime-test. If you use them, a one-line "works on my setup" in a [GitHub Issue](https://github.com/Sebastien-VZN/flutter_interactive_viewer_vector/issues) would help harden the support matrix.
+Tested personally on **Android, Linux and Windows** — that's the hardware I have. iOS and macOS are no longer built or tested: the package is pure Dart and may work there, without any guarantee.
 
 ## Maintenance & contribution
 

@@ -74,8 +74,8 @@ Native only — CanvasKit/HTML rendering on the web has its own performance char
 | Android | Manually validated |
 | Linux | Manually validated |
 | Windows | Manually validated |
-| iOS | CI-compiled, no runtime tests |
-| macOS | CI-compiled, no runtime tests |
+| iOS | No longer built or tested |
+| macOS | No longer built or tested |
 
 ## Origin & license
 

@@ -115,10 +115,10 @@ Natif uniquement — le rendu CanvasKit/HTML sur le web a ses propres caractéri
 | Android | Validé manuellement |
 | Linux | Validé manuellement |
 | Windows | Validé manuellement |
-| iOS | Compilé par CI, pas de tests runtime |
-| macOS | Compilé par CI, pas de tests runtime |
+| iOS | Plus compilé ni testé |
+| macOS | Plus compilé ni testé |
 
-Testé personnellement sur **Android, Linux et Windows** — c'est le matériel dont je dispose. iOS et macOS compilent proprement à chaque run CI mais je n'ai pas d'appareils pour les tester en runtime. Si vous les utilisez, une ligne "ça marche chez moi" dans une [GitHub Issue](https://github.com/Sebastien-VZN/flutter_interactive_viewer_vector/issues) aiderait à consolider la matrice de support.
+Testé personnellement sur **Android, Linux et Windows** — c'est le matériel dont je dispose. iOS et macOS ne sont plus compilés ni testés : le package est en pur Dart et peut y fonctionner, sans aucune garantie.
 
 ## Maintenance & contribution
 
